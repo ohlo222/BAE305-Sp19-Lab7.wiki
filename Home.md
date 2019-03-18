@@ -9,10 +9,11 @@ The goal of this lab is to program a robot to be able to follow a black tape U s
 - Arduino
 
 # Assembly Procedures
+This lab required a lot of trial and error in running the robot in order to develop the code to complete the task provided.
 ** code **
 
 # Test Equipment
-- Arduino serial monitor
+- Arduino Serial Monitor
 
 # Test Procedures
 - In order for the program to recognize the difference in the two surfaces (tape and tile), the serial.print command, found above in the code, was used to see the output voltages of the light sensors in Arduino. 
