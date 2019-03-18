@@ -9,11 +9,16 @@ The goal of this lab is to program a robot to be able to follow a black tape U s
 - Arduino
 
 # Assembly Procedures
-With this
+
+
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+- Arduino serial monitor
+
 # Test Procedures
-How did you test the system to get your results
+In order for the program to recognize the difference in the two surfaces (tape and tile), the serial.print command, found above in the code, was used to be able to see the output voltages of the light sensors. 
+1. Upload the code onto the board and keep the cable connected. For this step, the board and robot need to be on but the wheels do not need to be moving so a separate code with just the serial print for both the light sensors is optional.
+2. 
+
 # Test Results
 Our group ran into troubles toward the end of this lab while trying to run the program on the robot. 
 
