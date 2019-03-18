@@ -22,7 +22,7 @@ In order for the program to recognize the difference in the two surfaces (tape a
 4. Determine the cutoff between each surface. This value will be used in the code in order to tell the robot when to turn, stop and readjust. Note the cutoff voltage could differ between each light sensor which can easily be accommodated in the code.
 
 # Test Results
-Our group ran into troubles toward the end of this lab while trying to run the program on the robot. 
+The results of this experiment depended on whether or not the robot ran two times successfully on the provided tape track.
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+With quite a few road blocks hit, we were unable to successfully run a full time around the track without difficulties. 
