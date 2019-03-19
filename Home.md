@@ -11,6 +11,8 @@ The goal of this lab is to program a robot to be able to follow a black tape U s
 # Assembly Procedures
 ![code](https://user-images.githubusercontent.com/46691724/54636062-f0909f80-4a5b-11e9-9325-5869c2085533.png)
 
+![lab7](https://user-images.githubusercontent.com/46691734/54636598-300bbb80-4a5d-11e9-9a09-a9eb91914494.png)
+
 # Test Equipment
 - Arduino Serial Monitor
 
