@@ -25,4 +25,4 @@ In order for the program to recognize the difference in the two surfaces (tape a
 The results of this experiment depended on whether or not the robot ran two times successfully on the provided tape track.
 
 # Discussion
-With quite a few road blocks hit, we were unable to successfully run a full time around the track without difficulties. Though our code appeared that it should run smoothly, each time there was a problem with one of the steps. We stayed for the entirety of the lab and even with the assistance of several others including our TA, our robot was unable to successfully complete all of the tasks. 
+With quite a few road blocks hit, we were unable to successfully run a full time around the track without difficulties. Though our code appeared that it should run smoothly, each time there was a problem with one of the steps. Even after editing the code countless times, changing our voltage ranges, and ensuring every piece of our equipment was working properly, we were unsuccessful. We stayed for the entirety of the lab and even with the assistance of several others including our TA, our robot could not complete the task.
