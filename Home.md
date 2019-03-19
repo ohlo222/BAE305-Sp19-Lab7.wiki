@@ -9,6 +9,11 @@ The goal of this lab is to program a robot to be able to follow a black tape U s
 - Arduino
 
 # Assembly Procedures
+1. Initialize constants before setup. This should include all of the TB6612 h-bridge pin connected to the Arduino.
+2. Create a loop that will allow the robot to constantly read the line follower voltages and act accordingly using the baseline voltage as a comparison (more about how to find this in the test procedures). The "else if" command is recommended for this step. 
+3. The turn and forward commands were found in Lab 6 while testing the mobility and sensing ability of the robot.
+4. The commands controlling the robot to adjust its direction to continue to follow the line should focus on changing one wheel to speed up in response to the opposite line sensor detecting the tape, and vice versa.
+
 ![code](https://user-images.githubusercontent.com/46691724/54636062-f0909f80-4a5b-11e9-9325-5869c2085533.png)
 
 ![lab7](https://user-images.githubusercontent.com/46691734/54636598-300bbb80-4a5d-11e9-9a09-a9eb91914494.png)
